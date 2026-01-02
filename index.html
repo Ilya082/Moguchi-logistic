@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Могучие перевозки — грузоперевозки и переезды в Перми</title>
+  <meta name="description" content="Могучие перевозки (Пермь): переезды, доставка мебели и техники, перевозка крупногабарита. Быстро, аккуратно, без скрытых доплат. +7 952 317 53 49, Telegram @Danila101159" />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Могучие перевозки — Пермь" />
+  <meta property="og:description" content="Переезды • Доставка • Грузоперевозки. Быстро и аккуратно." />
+  <meta property="og:type" content="website" />
+
+  <!-- LocalBusiness JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "name": "Могучие перевозки",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Пермь",
+      "addressCountry": "RU"
+    },
+    "telephone": "+79523175349",
+    "areaServed": "Пермь и Пермский край",
+    "url": "",
+    "sameAs": ["https://t.me/Danila101159"]
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#11131a;
+      --muted:#a9b0c3;
+      --text:#f3f5ff;
+      --red:#e11d2e;
+      --red2:#ff3344;
+      --line:rgba(255,255,255,.08);
+      --shadow: 0 18px 60px rgba(0,0,0,.55);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 800px at 70% 0%, rgba(225,29,46,.16), transparent 60%),
+                               radial-gradient(900px 600px at 0% 35%, rgba(255,51,68,.10), transparent 60%),
+                               var(--bg);
+              color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1120px;margin:0 auto;padding:24px}
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+      position:sticky;top:0;z-index:10;
+      padding:14px 24px;
+      background:rgba(11,12,16,.72);
+      backdrop-filter: blur(12px);
+      border-bottom:1px solid var(--line);
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .mark{
+      width:38px;height:38px;border-radius:12px;
+      background:linear-gradient(135deg,var(--red),#6b0f18);
+      box-shadow:0 10px 30px rgba(225,29,46,.25);
+      position:relative;overflow:hidden;
+    }
+    .mark:before{
+      content:"";position:absolute;inset:-40% -40%;
+      background:radial-gradient(circle at 35% 35%, rgba(255,255,255,.22), transparent 55%);
+      transform:rotate(18deg);
+    }
+    .brand h1{margin:0;font-size:14px;letter-spacing:.12em;text-transform:uppercase;line-height:1.1}
+    .brand small{display:block;color:var(--muted);font-size:12px;letter-spacing:.02em;text-transform:none;margin-top:4px}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{color:var(--muted);font-size:14px;padding:8px 10px;border-radius:12px}
+    nav a:hover{background:rgba(255,255,255,.06);color:var(--text)}
+    .ctaRow{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:11px 14px;border-radius:14px;border:1px solid var(--line);
+      background:rgba(255,255,255,.06);color:var(--text);font-weight:600;font-size:14px;
+      transition:.18s ease;cursor:pointer
+    }
+    .btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.10)}
+    .btn.primary{
+      border-color:rgba(225,29,46,.35);
+      background:linear-gradient(135deg,var(--red),var(--red2));
+      box-shadow:0 14px 42px rgba(225,29,46,.22);
+    }
+    .btn.primary:hover{filter:saturate(1.05);transform:translateY(-1px)}
+    .hero{
+      padding:42px 0 10px;
+      display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:stretch;
+    }
+    .heroCard{
+      border:1px solid var(--line);border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      box-shadow:var(--shadow);
+      padding:26px;
+      position:relative;overflow:hidden;
+    }
+    .heroCard:after{
+      content:"";position:absolute;right:-160px;top:-160px;width:320px;height:320px;border-radius:50%;
+      background:radial-gradient(circle, rgba(225,29,46,.25), transparent 60%);
+      filter:blur(0px);
+    }
+    .kicker{color:rgba(255,255,255,.9);letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+    .title{margin:10px 0 10px;font-size:40px;line-height:1.05}
+    .subtitle{margin:0;color:var(--muted);font-size:16px;line-height:1.55;max-width:58ch}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .badge{
+      padding:8px 10px;border-radius:999px;border:1px solid var(--line);
+      color:rgba(255,255,255,.9);background:rgba(255,255,255,.05);font-size:13px
+    }
+    .grid2{display:grid;grid-template-columns:1fr;gap:16px}
+    .miniCard{
+      border:1px solid var(--line);border-radius:var(--radius);
+      background:rgba(17,19,26,.75);
+      padding:18px;
+    }
+    .miniCard h3{margin:0 0 8px;font-size:16px}
+    .miniCard p{margin:0;color:var(--muted);line-height:1.55;font-size:14px}
+    .section{padding:36px 0}
+    .section h2{margin:0 0 12px;font-size:26px}
+    .section p.lead{margin:0 0 18px;color:var(--muted);max-width:70ch;line-height:1.6}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{
+      border:1px solid var(--line);border-radius:var(--radius);
+      background:rgba(17,19,26,.72);
+      padding:16px;
+      transition:.18s ease
+    }
+    .card:hover{transform:translateY(-2px);background:rgba(17,19,26,.9)}
+    .card .cap{color:rgba(255,255,255,.88);font-weight:700;margin:0 0 6px}
+    .card .txt{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .step{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:rgba(255,255,255,.04)}
+    .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:12px;
+      background:rgba(225,29,46,.18);border:1px solid rgba(225,29,46,.28);font-weight:800}
+    .step h3{margin:10px 0 6px}
+    .step p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+    .fleet{
+      display:grid;grid-template-columns:1fr 1fr;gap:14px
+    }
+    .fleet .heroCard{padding:18px}
+    .list{margin:0;padding-left:18px;color:var(--muted);line-height:1.65}
+    .formWrap{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:start
+    }
+    form{
+      border:1px solid var(--line);border-radius:var(--radius);
+      background:rgba(17,19,26,.72);
+      padding:18px;
+    }
+    label{display:block;font-size:13px;color:rgba(255,255,255,.85);margin:10px 0 6px}
+    input,textarea{
+      width:100%;padding:12px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.10);
+      background:rgba(0,0,0,.25);color:var(--text);outline:none
+    }
+    input:focus,textarea:focus{border-color:rgba(225,29,46,.45);box-shadow:0 0 0 4px rgba(225,29,46,.15)}
+    textarea{min-height:96px;resize:vertical}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .agree{display:flex;gap:10px;align-items:flex-start;margin-top:12px;color:var(--muted);font-size:12.5px;line-height:1.45}
+    .agree input{width:auto;margin-top:3px}
+    .hint{color:var(--muted);font-size:12.5px;line-height:1.5;margin:10px 0 0}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    details{
+      border:1px solid var(--line);border-radius:var(--radius);
+      background:rgba(255,255,255,.04);
+      padding:14px 14px;
+    }
+    summary{cursor:pointer;font-weight:700}
+    details p{margin:10px 0 0;color:var(--muted);line-height:1.6}
+    footer{
+      border-top:1px solid var(--line);
+      margin-top:22px;
+      padding:22px 0 90px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .mobileBar{
+      position:fixed;left:0;right:0;bottom:0;z-index:20;
+      padding:10px 12px;
+      background:rgba(11,12,16,.78);
+      backdrop-filter: blur(12px);
+      border-top:1px solid var(--line);
+      display:none;
+    }
+    .mobileBar .btn{flex:1}
+    .mobileBar .rowBtns{display:flex;gap:10px}
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr)}
+      .formWrap{grid-template-columns:1fr}
+      nav{display:none}
+      .mobileBar{display:block}
+    }
+    @media (max-width: 520px){
+      .title{font-size:34px}
+      .row{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+      .faq{grid-template-columns:1fr}
+      .topbar{padding:12px 14px}
+      .wrap{padding:18px}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"></div>
+      <div>
+        <h1>МОГУЧИЕ ПЕРЕВОЗКИ</h1>
+        <small>Пермь • Переезды • Доставка • Грузоперевозки</small>
+      </div>
+    </div>
+
+    <nav aria-label="Навигация">
+      <a href="#services">Услуги</a>
+      <a href="#how">Как работаем</a>
+      <a href="#fleet">Автопарк</a>
+      <a href="#order">Заявка</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="ctaRow">
+      <a class="btn" href="tel:+79523175349">Позвонить</a>
+      <a class="btn primary" href="https://t.me/Danila101159" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="top">
+      <div class="heroCard">
+        <div class="kicker">НАДЁЖНО • БЫСТРО • АККУРАТНО</div>
+        <h2 class="title">Грузоперевозки и переезды<br/>в Перми</h2>
+        <p class="subtitle">
+          <b>Могучие перевозки</b> — доставка мебели и техники, переезды (квартира/офис), перевозка крупногабарита.
+          Приезжаем вовремя, работаем по-человечески, без скрытых доплат.
+        </p>
+
+        <div class="badges">
+          <span class="badge">Без скрытых доплат</span>
+          <span class="badge">Приезд вовремя</span>
+          <span class="badge">Аккуратная погрузка</span>
+          <span class="badge">Фото-отчёт по запросу</span>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <a class="btn primary" href="#order">Рассчитать стоимость</a>
+          <a class="btn" href="https://t.me/Danila101159" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+
+        <p class="hint">
+          Контакты: <b>+7 952 317 53 49</b> • <b>@Danila101159</b> • Данила Могутнов
+        </p>
+      </div>
+
+      <div class="grid2">
+        <div class="miniCard">
+          <h3>Время — деньги</h3>
+          <p>Сразу уточняем детали и называем понятную стоимость. Если нужно — подскажем оптимальный вариант по объёму.</p>
+        </div>
+        <div class="miniCard">
+          <h3>Работаем по Перми и краю</h3>
+          <p>Город, пригород, Пермский край. Межгород — по договорённости.</p>
+        </div>
+        <div class="miniCard">
+          <h3>Аккуратно с вещами</h3>
+          <p>Техника, мебель, коробки — всё фиксируем и перевозим бережно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги</h2>
+      <p class="lead">Выбирай задачу — сделаем быстро и аккуратно. Если не уверен, что подходит — просто напиши в Telegram.</p>
+
+      <div class="cards">
+        <div class="card">
+          <p class="cap">Переезды</p>
+          <p class="txt">Квартира/офис. Поможем организовать погрузку и доставку без суеты.</p>
+        </div>
+        <div class="card">
+          <p class="cap">Доставка крупногабарита</p>
+          <p class="txt">Холодильник, стиралка, диван, стройматериалы — довезём как надо.</p>
+        </div>
+        <div class="card">
+          <p class="cap">Мебель и техника</p>
+          <p class="txt">Аккуратная перевозка, фиксация, контроль при выгрузке.</p>
+        </div>
+        <div class="card">
+          <p class="cap">По Перми и краю</p>
+          <p class="txt">Город/пригород/край. Межгород — по договорённости.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <h2>Как работаем</h2>
+      <p class="lead">Простой процесс: без лишних слов — результат.</p>
+
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>Заявка</h3>
+          <p>Пишешь или звонишь: что везём, откуда/куда, когда нужно.</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>Уточняем детали</h3>
+          <p>Объём, подъезды, этажи, лифт, время. Называем стоимость.</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>Подача машины</h3>
+          <p>Приезжаем вовремя, помогаем загрузить, фиксируем груз.</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <h3>Доставка</h3>
+          <p>Разгрузка, передача, по запросу — фото-отчёт.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fleet">
+      <h2>Автопарк</h2>
+      <p class="lead">Рабочая машина под задачи города.</p>
+
+      <div class="fleet">
+        <div class="heroCard">
+          <h3 style="margin:0 0 8px">Лада Ларгус</h3>
+          <p class="subtitle" style="margin:0 0 12px">
+            Подходит для коробок, мебели, бытовой техники и переездов по городу.
+          </p>
+          <ul class="list">
+            <li>Оптимально для городских перевозок</li>
+            <li>Удобно для доставки крупногабарита</li>
+            <li>Аккуратная фиксация груза</li>
+          </ul>
+        </div>
+
+        <div class="heroCard">
+          <h3 style="margin:0 0 8px">Кому и куда</h3>
+          <p class="subtitle" style="margin:0 0 12px">
+            Работаем: Пермь • Пермский край • межгород по договорённости.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn" href="tel:+79523175349">Позвонить</a>
+            <a class="btn primary" href="#order">Оставить заявку</a>
+          </div>
+          <p class="hint">Данила Могутнов • +7 952 317 53 49 • Telegram @Danila101159</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <h2>Заявка / расчёт</h2>
+      <p class="lead">Заполни форму — и мы быстро сориентируем по цене. Можно отправить в Telegram одним кликом.</p>
+
+      <div class="formWrap">
+        <form id="orderForm">
+          <div class="row">
+            <div>
+              <label for="name">Имя</label>
+              <input id="name" name="name" placeholder="Например, Андрей" autocomplete="name" />
+            </div>
+            <div>
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" placeholder="+7 ___ ___-__-__" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="from">Откуда</label>
+              <input id="from" name="from" placeholder="Адрес / район" />
+            </div>
+            <div>
+              <label for="to">Куда</label>
+              <input id="to" name="to" placeholder="Адрес / район" />
+            </div>
+          </div>
+
+          <label for="what">Что везём</label>
+          <input id="what" name="what" placeholder="Например: диван + 10 коробок" />
+
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" name="comment" placeholder="Этаж, есть ли лифт, время, нюансы..."></textarea>
+
+          <div class="agree">
+            <input id="agree" type="checkbox" required />
+            <label for="agree" style="margin:0">
+              Согласен(а) на обработку данных для связи по заявке.
+            </label>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+            <button class="btn primary" type="submit">Отправить</button>
+            <button class="btn" type="button" id="sendTg">Отправить в Telegram</button>
+          </div>
+
+          <p class="hint">
+            Важно: сейчас форма отправляет в Telegram (быстро и без серверов).  
+            Если захочешь “как у взрослого” с заявками на почту/в таблицу — подключим Formspree/Netlify за 5 минут.
+          </p>
+
+          <!--
+            Вариант B: отправка на сервис (Formspree / Netlify Forms)
+            1) Заменить <form id="orderForm"> на:
+               <form action="ВАШ_URL" method="POST">
+            2) Добавить name атрибуты уже стоят.
+          -->
+        </form>
+
+        <div class="miniCard">
+          <h3>Быстрые контакты</h3>
+          <p style="margin:0 0 10px;color:var(--muted);line-height:1.6">
+            Если надо срочно — лучше сразу в Telegram: там быстрее уточним детали.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn" href="tel:+79523175349">Позвонить</a>
+            <a class="btn primary" href="https://t.me/Danila101159" target="_blank" rel="noopener">Написать в Telegram</a>
+          </div>
+          <p class="hint" style="margin-top:12px">
+            Данила Могутнов • Пермь
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>FAQ</h2>
+      <p class="lead">Коротко по частым вопросам.</p>
+
+      <div class="faq">
+        <details>
+          <summary>Сколько стоит перевозка?</summary>
+          <p>Цена зависит от маршрута, объёма и условий (этажи/лифт/время). Напиши “что/откуда/куда” — быстро сориентируем.</p>
+        </details>
+        <details>
+          <summary>Работаете вечером / срочно?</summary>
+          <p>Да, по договорённости. Лучше написать в Telegram — там быстрее всё решим.</p>
+        </details>
+        <details>
+          <summary>Помогаете с погрузкой/разгрузкой?</summary>
+          <p>По договорённости. Укажи в заявке — обсудим и сразу скажем стоимость.</p>
+        </details>
+        <details>
+          <summary>Можно ли межгород?</summary>
+          <p>Да, возможно. Напиши направление и примерный объём — согласуем условия.</p>
+        </details>
+        <details>
+          <summary>Как быстро приедете?</summary>
+          <p>Зависит от загруженности и района. Обычно по городу — максимально оперативно, если свободны.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div>
+          <b style="color:var(--text)">МОГУЧИЕ ПЕРЕВОЗКИ</b><br/>
+          Пермь • Пермский край • межгород по договорённости
+        </div>
+        <div>
+          <a href="tel:+79523175349"><b style="color:var(--text)">+7 952 317 53 49</b></a><br/>
+          <a href="https://t.me/Danila101159" target="_blank" rel="noopener">@Danila101159</a>
+        </div>
+      </div>
+      <div style="margin-top:12px;color:rgba(169,176,195,.85)">
+        © <span id="y"></span> Могучие перевозки. Все права защищены.
+      </div>
+    </footer>
+  </main>
+
+  <div class="mobileBar" aria-label="Быстрые действия">
+    <div class="rowBtns">
+      <a class="btn" href="tel:+79523175349">Позвонить</a>
+      <a class="btn primary" href="https://t.me/Danila101159" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+
+  <script>
+    const tgUser = "Danila101159";
+    const yearEl = document.getElementById("y");
+    yearEl.textContent = new Date().getFullYear();
+
+    function buildMessage() {
+      const get = (id) => (document.getElementById(id).value || "").trim();
+      const name = get("name");
+      const phone = get("phone");
+      const from = get("from");
+      const to = get("to");
+      const what = get("what");
+      const comment = get("comment");
+
+      const lines = [
+        "Заявка с сайта «Могучие перевозки»",
+        name ? `Имя: ${name}` : null,
+        phone ? `Телефон: ${phone}` : null,
+        from ? `Откуда: ${from}` : null,
+        to ? `Куда: ${to}` : null,
+        what ? `Что везём: ${what}` : null,
+        comment ? `Комментарий: ${comment}` : null
+      ].filter(Boolean);
+
+      return lines.join("\n");
+    }
+
+    function openTelegram() {
+      const msg = encodeURIComponent(buildMessage());
+      const url = `https://t.me/${tgUser}?text=${msg}`;
+      window.open(url, "_blank", "noopener");
+    }
+
+    document.getElementById("sendTg").addEventListener("click", () => {
+      const agree = document.getElementById("agree");
+      if (!agree.checked) {
+        alert("Нужно согласие на обработку данных (чекбокс).");
+        return;
+      }
+      openTelegram();
+    });
+
+    document.getElementById("orderForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const agree = document.getElementById("agree");
+      if (!agree.checked) {
+        alert("Нужно согласие на обработку данных (чекбокс).");
+        return;
+      }
+      openTelegram();
+    });
+  </script>
+</body>
+</html>
